@@ -7,6 +7,10 @@ ifeq ($(CONFIG_ARCH_KALAMA),y)
 dtbo-y += kalama-cnss.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_QCS405),y)
+dtbo-y += qcs405-icnss.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_KHAJE),y)
 dtbo-y += khaje-cnss.dtbo
 endif
@@ -15,8 +19,17 @@ ifeq ($(CONFIG_ARCH_BLAIR),y)
 dtbo-y += blair-cnss.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_HOLI),y)
+dtbo-y += holi-cnss.dtbo
+dtbo-y += holi-pm6125-cnss.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_CROW),y)
 dtbo-y += crow-cnss.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_SA6155),y)
+dtbo-y += sa6155p-cnss.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_SA8155),y)
@@ -33,6 +46,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
 dtbo-y += pineapple-kiwi-cnss.dtbo
+dtbo-y += pineapplep-hdk-kiwi-cnss.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_MONACO),y)
