@@ -10,6 +10,7 @@ endif
 ifeq ($(CONFIG_ARCH_KALAMA),y)
 dtbo-y += kalama-cnss.dtbo
 dtbo-y += kalama-aim300-cnss.dtbo
+dtbo-y += kalama-rb5-gen2-cnss.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_QCS405),y)
@@ -89,6 +90,10 @@ dtbo-y += lemans-cnss.dtbo
 endif
 endif
 
+ifeq ($(CONFIG_ARCH_NEO),y)
+dtbo-y += neo-kiwi-cnss.dtbo
+dtbo-y += neo_luna-v2-kiwi-cnss.dtbo
+endif
 
 ifeq ($(CONFIG_ARCH_ANORAK),y)
 dtbo-y += anorak-hsp-cnss.dtbo
@@ -118,6 +123,10 @@ endif
 
 ifeq ($(CONFIG_ARCH_TRINKET),y)
 dtbo-y += trinket-cnss.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_SCUBA),y)
+dtbo-y += scuba-cnss.dtbo
 endif
 
 always-y	:= $(dtb-y) $(dtbo-y)
